@@ -76,7 +76,7 @@ print("extrapolation of two steps), with the largest analytic force and virial c
       "'–': not computed.\n")
 print("| folder | largest deviation force | largest force | largest deviation virial | largest virial |")
 print("|---|---|---|---|---|")
-for folder in sorted(glob.glob("finite_differences/*")) + sorted(glob.glob("regtests_17_18/tikhonov_*")):
+for folder in sorted(glob.glob("finite_differences/*")) + sorted(glob.glob("regression_tests/tikhonov_*")):
     cases = sorted({re.sub(r"_[fs]_[0-9.]+\.out$", "", os.path.basename(p))
                     for p in glob.glob(os.path.join(folder, "*_[fs]_*.out"))})
     for case in cases:

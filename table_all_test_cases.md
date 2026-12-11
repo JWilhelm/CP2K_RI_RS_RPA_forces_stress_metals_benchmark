@@ -22,12 +22,12 @@ extrapolation of two steps), with the largest analytic force and virial componen
 | finite_differences/mg2_t1000 | 1.8e-04 | 5.5e-02 | – | – |
 | finite_differences/na2 | 4.6e-06 | 5.6e-03 | 1.3e-06 | 3.8e-02 |
 | finite_differences/pb2 | 1.1e-08 | 9.6e-02 | 2.1e-07 | 2.7e+00 |
-| regtests_17_18/tikhonov_1e-6 | 3.7e-08 | 4.1e-02 | 1.3e-07 | 8.2e-02 |
-| regtests_17_18/tikhonov_1e-8 | 6.1e-06 | 4.1e-02 | 2.6e-05 | 8.2e-02 |
-| regtests_17_18/tikhonov_1e-8_nt12 | 5.2e-06 | 4.1e-02 | 2.0e-05 | 8.2e-02 |
-| regtests_17_18/tikhonov_1e-8_omp1 | 4.5e-06 | 4.1e-02 | 4.3e-05 | 8.2e-02 |
-| regtests_17_18/tikhonov_1e-8_t1000 | 4.6e-06 | 3.3e-02 | 2.2e-05 | 5.4e-02 |
-| regtests_17_18/tikhonov_1e-8_tight_eps | 3.1e-06 | 4.1e-02 | 4.2e-05 | 8.2e-02 |
+| regression_tests/tikhonov_1e-6 | 3.7e-08 | 4.1e-02 | 1.3e-07 | 8.2e-02 |
+| regression_tests/tikhonov_1e-8 | 6.1e-06 | 4.1e-02 | 2.6e-05 | 8.2e-02 |
+| regression_tests/tikhonov_1e-8_nt12 | 5.2e-06 | 4.1e-02 | 2.0e-05 | 8.2e-02 |
+| regression_tests/tikhonov_1e-8_omp1 | 4.5e-06 | 4.1e-02 | 4.3e-05 | 8.2e-02 |
+| regression_tests/tikhonov_1e-8_t1000 | 4.6e-06 | 3.3e-02 | 2.2e-05 | 5.4e-02 |
+| regression_tests/tikhonov_1e-8_tight_eps | 3.1e-06 | 4.1e-02 | 4.2e-05 | 8.2e-02 |
 
 # Pressure against the equation of state
 
