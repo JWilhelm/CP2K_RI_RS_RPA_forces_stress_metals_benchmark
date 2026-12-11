@@ -1,0 +1,6 @@
+Al a0 4.0138 A  B0   80.9 GPa  B0'  4.62  fit rms  0.02 meV  p(a = 4.0100)     2318 bar
+Na a0 4.1606 A  B0    8.5 GPa  B0'  3.77  fit rms  0.00 meV  p(a = 4.1000)     4042 bar
+Cs a0 5.9452 A  B0    3.1 GPa  B0'  2.99  fit rms  0.00 meV  p(a = 5.8700)     1270 bar
+Ca a0 5.4789 A  B0   20.8 GPa  B0'  3.59  fit rms  0.00 meV  p(a = 5.3600)    15371 bar
+Pb a0 5.0201 A  B0   41.4 GPa  B0'  4.99  fit rms  0.15 meV  p(a = 4.7800)    87919 bar
+Ag a0 4.0710 A  B0  113.1 GPa  B0'  5.72  fit rms  0.00 meV  p(a = 3.9900)    80944 bar
